@@ -170,10 +170,12 @@ Assert-True ($skillText -match '(?m)^---\s*\r?\nname: c-drive-safe-cleanup\s*\r?
 Assert-True ($skillText -match '(?m)^description: .+$') 'SKILL.md frontmatter has a description'
 Assert-True ($skillText -match '(?m)^license: MIT\s*$') 'SKILL.md frontmatter has a license'
 Assert-True ($skillText -match '(?m)^compatibility: .+$') 'SKILL.md frontmatter has a compatibility note'
-Assert-True ($skillText -match '(?m)^\s+version: "1\.0\.0"\s*$') 'SKILL.md metadata has version 1.0.0'
+$versionText = (Get-Content -LiteralPath (Join-Path $repoRoot 'VERSION') -Raw -Encoding UTF8).Trim()
+Assert-True ($skillText -match ('(?m)^\s+version: "' + [regex]::Escape($versionText) + '"\s*$')) 'SKILL.md metadata matches VERSION'
+Assert-True ($versionText -match '^\d+\.\d+\.\d+$') 'VERSION uses semantic versioning'
 
 $requiredFiles = @(
-    'README.md', 'LICENSE', 'VERSION', 'CHANGELOG.md', 'SECURITY.md', 'CONTRIBUTING.md',
+    'README.md', 'README.zh-CN.md', 'LICENSE', 'VERSION', 'CHANGELOG.md', 'SECURITY.md', 'CONTRIBUTING.md',
     'CODE_OF_CONDUCT.md', '.gitignore', '.gitattributes', '.editorconfig',
     '.github\workflows\ci.yml', '.github\PULL_REQUEST_TEMPLATE.md',
     '.github\ISSUE_TEMPLATE\bug_report.yml', '.github\ISSUE_TEMPLATE\feature_request.yml',

@@ -5,7 +5,7 @@ Thanks for improving C Drive Safe Cleanup.
 ## Development setup
 
 ```powershell
-git clone https://github.com/M1nt0108/liangloveqin.git c-drive-safe-cleanup
+git clone https://github.com/M1nt0108/C-Drive-Safe-Cleanup-Skill.git c-drive-safe-cleanup
 cd c-drive-safe-cleanup
 .\tests\Run-Tests.ps1
 ```

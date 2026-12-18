@@ -4,7 +4,7 @@ description: "Safely analyze and clean a Windows C: drive by measuring top-level
 license: MIT
 compatibility: "Windows 10/11 with PowerShell 5.1+ or PowerShell 7+; robocopy is required for quarantine moves."
 metadata:
-  version: "1.0.0"
+  version: "1.1.0"
   author: "M1nt0108"
 ---
 

@@ -1,5 +1,7 @@
 # C Drive Safe Cleanup Skill
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 A complete, safety-first agent skill for analyzing and cleaning a Windows C: drive.
 It measures disk usage, distinguishes installed software from old remnants, protects QQ/WeChat and
 other user-named data, quarantines uncertain leftovers on another volume, and produces a
@@ -79,11 +81,11 @@ Clone or copy this folder into your agent’s skill directory. Examples:
 
 ```powershell
 # Open Agent Skills convention (Codex/DSH-style skill folders)
-git clone https://github.com/M1nt0108/liangloveqin.git `
+git clone https://github.com/M1nt0108/C-Drive-Safe-Cleanup-Skill.git `
   "$HOME\.agents\skills\c-drive-safe-cleanup"
 
 # Claude Code skill folder
-git clone https://github.com/M1nt0108/liangloveqin.git `
+git clone https://github.com/M1nt0108/C-Drive-Safe-Cleanup-Skill.git `
   "$HOME\.claude\skills\c-drive-safe-cleanup"
 ```
 
@@ -93,7 +95,7 @@ If your agent has a skill manager, install the repository as a skill named
 For a quick local trial without installing:
 
 ```powershell
-git clone https://github.com/M1nt0108/liangloveqin.git D:\c-drive-safe-cleanup
+git clone https://github.com/M1nt0108/C-Drive-Safe-Cleanup-Skill.git D:\c-drive-safe-cleanup
 cd D:\c-drive-safe-cleanup
 ```
 

@@ -4,6 +4,18 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and this project uses
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-19
+
+### Added
+
+- Simplified Chinese guide: `README.zh-CN.md`.
+- Language switch links between the English and Chinese README files.
+
+### Changed
+
+- Repository renamed to `M1nt0108/C-Drive-Safe-Cleanup-Skill`; clone, contribution, and security
+  links were updated.
+
 ## [1.0.0] - 2026-12-19
 
 ### Added
