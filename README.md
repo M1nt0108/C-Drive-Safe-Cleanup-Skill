@@ -327,6 +327,7 @@ CI runs the same tests under PowerShell 7 and Windows PowerShell 5.1 on `windows
 .
 ├── SKILL.md                    # Agent entry point (load this first)
 ├── README.md                   # This guide
+├── README.zh-CN.md             # Simplified Chinese guide
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
 ├── SECURITY.md
