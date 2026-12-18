@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Run tests with PowerShell 7
+        shell: pwsh
+        run: |
+          $output = & pwsh -NoProfile -File ./tests/Run-Tests.ps1 2>&1
+          $code = $LASTEXITCODE
+          $output | ForEach-Object { Write-Host $_ }
+          if ($code -ne 0) {
+            $output | Select-Object -Last 30 | ForEach-Object { Write-Host "::error::$($_)" }
+            exit $code
+          }
+
+      - name: Run tests with Windows PowerShell 5.1
+        shell: powershell
+        run: |
+          $output = & powershell -NoProfile -File ./tests/Run-Tests.ps1 2>&1
+          $code = $LASTEXITCODE
+          $output | ForEach-Object { Write-Host $_ }
+          if ($code -ne 0) {
+            $output | Select-Object -Last 30 | ForEach-Object { Write-Host "::error::$($_)" }
+            exit $code
+          }

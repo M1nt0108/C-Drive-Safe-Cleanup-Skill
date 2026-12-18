@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a safe cache rule, review improvement, or documentation change
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What cleanup or review problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Path/product, why it is regenerable or why review is needed, and guards.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Change type
+      options:
+        - Cache rule
+        - Policy / protection
+        - Scanner / planner / executor
+        - Documentation
+        - Tests / CI
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: This does not add a broad or whole-installed-app delete path
+          required: true
+        - label: This does not weaken default QQ/WeChat/Tencent protection
+          required: true

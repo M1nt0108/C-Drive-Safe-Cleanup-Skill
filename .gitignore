@@ -1,0 +1,24 @@
+# Local cleanup runs and artifacts
+C-Cleanup-*/
+*.run/
+run/
+quarantine/
+Quarantine/
+*.csv.tmp
+*.json.tmp
+
+# Test sandboxes
+.test-sandbox-*/
+.test-debug-*/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# Logs and caches
+*.log
+__pycache__/
+*.pyc

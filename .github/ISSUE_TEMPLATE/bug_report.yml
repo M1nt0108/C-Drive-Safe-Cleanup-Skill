@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a functional or data-safety problem
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please redact usernames, local paths, credentials, and personal data.
+        For data-loss or privilege issues use the private security advisory flow.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the observed and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Prefer the synthetic test sandbox, not your real C: drive.
+    validations:
+      required: true
+  - type: input
+    id: powershell
+    attributes:
+      label: PowerShell version
+      placeholder: "7.4 / 5.1"
+  - type: input
+    id: version
+    attributes:
+      label: Skill version
+      placeholder: "1.0.0"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs
+      description: Redact paths, usernames, tokens, and process command lines.
